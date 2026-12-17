@@ -1,0 +1,466 @@
+[
+  {
+    "id": "exp-01",
+    "expression": "Vamos a por ello",
+    "episode": "p1",
+    "timecode": "4:53",
+    "startSec": 293,
+    "explanation": "Expresión muy utilizada en España para animar a empezar una prueba, un reto o un objetivo con energía y decisión.",
+    "hy": "Դե՛, սկսենք / Առա՛ջ, անենք դա",
+    "hyExplanation": "Իսպանիայում շատ տարածված արտահայտություն՝ եռանդով և վճռականությամբ որևէ փորձություն կամ նպատակ սկսելու համար։",
+    "examples": [
+      { "es": "Venga, vamos a por ello, comenzamos con El Rosco.", "hy": "Դե՛, սկսենք, անցնում ենք Ռոսկոյին։" },
+      { "es": "El examen es mañana, así que vamos a por ello con ganas.", "hy": "Քննությունը վաղն է, այնպես որ եկեք եռանդով պատրաստվենք։" }
+    ],
+    "exercise": {
+      "id": "exp-q-01",
+      "prompt": "¿Cuándo usamos la expresión «Vamos a por ello»?",
+      "hyPrompt": "Ե՞րբ ենք օգտագործում «Vamos a por ello» արտահայտությունը։",
+      "options": [
+        { "id": "exp-01-a", "text": "Para animar a empezar un reto con energía", "hy": "Եռանդով մարտահրավեր սկսելու խրախուսանքի համար", "isCorrect": true },
+        { "id": "exp-01-b", "text": "Para despedirse tristemente de alguien", "hy": "Տխուր հրաժեշտ տալու համար", "isCorrect": false, "wrongReason": "No es una despedida, sino una invitación entusiasta a comenzar.", "hyWrongReason": "Սա հրաժեշտ չէ, այլ սկսելու ոգևորիչ կոչ։" },
+        { "id": "exp-01-c", "text": "Para pedir disculpas por un error", "hy": "Սխալի համար ներողություն խնդրելու համար", "isCorrect": false, "wrongReason": "Para pedir disculpas usamos «perdón» o «lo siento».", "hyWrongReason": "Ներողություն խնդրելու համար օգտագործում ենք «perdón» կամ «lo siento»։" },
+        { "id": "exp-01-d", "text": "Para rechazar una invitación", "hy": "Հրավերը մերժելու համար", "isCorrect": false, "wrongReason": "Al contrario, expresa decisión positiva de aceptar y empezar.", "hyWrongReason": "Ընդհակառակը, այն արտահայտում է սկսելու վճռականություն։" }
+      ],
+      "explanation": "«Ir a por algo» en español de España significa buscar un objetivo con entusiasmo.",
+      "hyExplanation": "Իսպանիայի իսպաներենում «ir a por algo» նշանակում է եռանդով ձգտել նպատակին։",
+      "example": "¡Venga, equipo, vamos a por ello!",
+      "hyExample": "Դե՛, թիմ, առաջ սկսենք։"
+    }
+  },
+  {
+    "id": "exp-02",
+    "expression": "Te toca elegir",
+    "episode": "p1",
+    "timecode": "0:45",
+    "startSec": 45,
+    "explanation": "Se usa cuando llega el turno de otra persona para decidir o escoger una opción en un juego o situación cotidiana.",
+    "hy": "Ընտրելու հերթը քոնն է",
+    "hyExplanation": "Օգտագործվում է, երբ գալիս է մյուսի հերթը որոշում կայացնելու կամ ընտրություն անելու։",
+    "examples": [
+      { "es": "Fanny, te toca elegir entre la letra C y la G.", "hy": "Ֆանի, ընտրելու հերթը քոնն է՝ C և G տառերի միջև։" },
+      { "es": "Ayer elegí yo la película; hoy te toca elegir a ti.", "hy": "Երեկ ես ընտրեցի ֆիլմը, այսօր քո հերթն է ընտրելու։" }
+    ],
+    "exercise": {
+      "id": "exp-q-02",
+      "prompt": "¿Qué significa el verbo «tocar» en «Te toca elegir»?",
+      "hyPrompt": "Ի՞նչ է նշանակում «tocar» բայը «Te toca elegir» արտահայտության մեջ։",
+      "options": [
+        { "id": "exp-02-a", "text": "Que es tu turno", "hy": "Որ քո հերթն է", "isCorrect": true },
+        { "id": "exp-02-b", "text": "Que debes tocar un instrumento musical", "hy": "Որ պետք է երաժշտական գործիք նվագես", "isCorrect": false, "wrongReason": "Aquí «tocar» no significa música, sino turno.", "hyWrongReason": "Այստեղ «tocar»-ը նվագել չի նշանակում, այլ հերթ։" },
+        { "id": "exp-02-c", "text": "Que has perdido la partida", "hy": "Որ պարտվել ես խաղում", "isCorrect": false, "wrongReason": "Indica turno de participación, no derrota.", "hyWrongReason": "Այն ցույց է տալիս մասնակցության հերթը, ոչ թե պարտությունը։" },
+        { "id": "exp-02-d", "text": "Que debes esperar en silencio", "hy": "Որ պետք է լուռ սպասես", "isCorrect": false, "wrongReason": "Significa exactamente lo contrario: ahora actúas tú.", "hyWrongReason": "Ճիշտ հակառակը՝ հիմա դու ես գործում։" }
+      ],
+      "explanation": "«Tocar + infinitivo» con pronombre indirecto (me toca, te toca, le toca) expresa de quién es el turno.",
+      "hyExplanation": "«Me toca / te toca / le toca + բայ» կառուցվածքը ցույց է տալիս՝ ում հերթն է։",
+      "example": "Ahora me toca responder a mí.",
+      "hyExample": "Հիմա իմ հերթն է պատասխանելու։"
+    }
+  },
+  {
+    "id": "exp-03",
+    "expression": "Una segunda oportunidad",
+    "episode": "p1",
+    "timecode": "0:38",
+    "startSec": 38,
+    "explanation": "Nueva ocasión que se ofrece a alguien para volver a intentar algo después de un primer intento fallido.",
+    "hy": "Երկրորդ հնարավորություն",
+    "hyExplanation": "Նոր առիթ կամ շանս՝ առաջին անհաջող փորձից հետո կրկին փորձելու համար։",
+    "examples": [
+      { "es": "Creíamos que merecías una segunda oportunidad, Fanny.", "hy": "Կարծում էինք, որ արժանի էիր երկրորդ հնարավորության, Ֆանի։" },
+      { "es": "Todo el mundo merece una segunda oportunidad para mejorar.", "hy": "Բոլորն արժանի են երկրորդ հնարավորության՝ կատարելագործվելու համար։" }
+    ],
+    "exercise": {
+      "id": "exp-q-03",
+      "prompt": "Completa la frase del programa: «Creíamos que merecías ______».",
+      "hyPrompt": "Լրացրու հաղորդման նախադասությունը՝ «Creíamos que merecías ______»։",
+      "options": [
+        { "id": "exp-03-a", "text": "una segunda oportunidad", "hy": "երկրորդ հնարավորություն", "isCorrect": true },
+        { "id": "exp-03-b", "text": "una primera derrota", "hy": "առաջին պարտություն", "isCorrect": false, "wrongReason": "El presentador la anima dándole una nueva ocasión.", "hyWrongReason": "Հաղորդավարը խրախուսում է նրան՝ նոր հնարավորություն տալով։" },
+        { "id": "exp-03-c", "text": "un silencio largo", "hy": "երկար լռություն", "isCorrect": false, "wrongReason": "No corresponde al sentido de repescar a una concursante.", "hyWrongReason": "Չի համապատասխանում մասնակցին վերադարձնելու իմաստին։" },
+        { "id": "exp-03-d", "text": "una silla vacía", "hy": "դատարկ աթոռ", "isCorrect": false, "wrongReason": "La expresión natural en español es «una segunda oportunidad».", "hyWrongReason": "Բնական արտահայտությունը «una segunda oportunidad»-ն է։" }
+      ],
+      "explanation": "Se usa tanto en concursos como en la vida diaria para hablar de volver a intentarlo.",
+      "hyExplanation": "Օգտագործվում է թե՛ մրցույթներում, թե՛ առօրյայում՝ նորից փորձելու իմաստով։",
+      "example": "Aprovecha esta segunda oportunidad al máximo.",
+      "hyExample": "Առավելագույնս օգտվիր այս երկրորդ հնարավորությունից։"
+    }
+  },
+  {
+    "id": "exp-04",
+    "expression": "Si no me equivoco",
+    "episode": "p2",
+    "timecode": "0:34",
+    "startSec": 34,
+    "explanation": "Fórmula educada que empleamos cuando creemos recordar un dato, pero dejamos abierta la posibilidad de corregirlo.",
+    "hy": "Եթե չեմ սխալվում",
+    "hyExplanation": "Քաղաքավարի ձևակերպում, երբ հիշում ենք փաստը, բայց թույլ ենք տալիս ճշտել այն։",
+    "examples": [
+      { "es": "Eres de Barcelona, si no me equivoco.", "hy": "Եթե չեմ սխալվում, Բարսելոնայից ես։" },
+      { "es": "Si no me equivoco, esta palabra lleva tilde.", "hy": "Եթե չեմ սխալվում, այս բառը շեշտ ունի։" }
+    ],
+    "exercise": {
+      "id": "exp-q-04",
+      "prompt": "¿Cuál es el significado equivalente de «Si no me equivoco»?",
+      "hyPrompt": "Ո՞րն է «Si no me equivoco» արտահայտության համարժեք իմաստը։",
+      "options": [
+        { "id": "exp-04-a", "text": "Creo que es así, aunque puedo estar equivocado", "hy": "Կարծում եմ՝ այդպես է, թեև կարող եմ սխալվել", "isCorrect": true },
+        { "id": "exp-04-b", "text": "No quiero escuchar tu respuesta", "hy": "Չեմ ուզում լսել քո պատասխանը", "isCorrect": false, "wrongReason": "Al contrario, es una expresión respetuosa de confirmación.", "hyWrongReason": "Ընդհակառակը, դա հարգալից ճշտման արտահայտություն է։" },
+        { "id": "exp-04-c", "text": "Estoy seguro de que todo está mal", "hy": "Վստահ եմ, որ ամեն ինչ սխալ է", "isCorrect": false, "wrongReason": "Se dice cuando creemos que el dato es correcto.", "hyWrongReason": "Ասվում է, երբ կարծում ենք, որ փաստը ճիշտ է։" },
+        { "id": "exp-04-d", "text": "Nunca he estado en esa ciudad", "hy": "Երբեք չեմ եղել այդ քաղաքում", "isCorrect": false, "wrongReason": "No tiene relación con viajar.", "hyWrongReason": "Կապ չունի ճանապարհորդելու հետ։" }
+      ],
+      "explanation": "El verbo pronominal «equivocarse» significa cometer un error.",
+      "hyExplanation": "«Equivocarse» բայը նշանակում է սխալվել։",
+      "example": "Si no me equivoco, el programa empieza a las ocho.",
+      "hyExample": "Եթե չեմ սխալվում, հաղորդումը սկսվում է ժամը ութին։"
+    }
+  },
+  {
+    "id": "exp-05",
+    "expression": "Me suena",
+    "episode": "p1",
+    "timecode": "13:57",
+    "startSec": 837,
+    "explanation": "Expresión coloquial para indicar que una canción, un nombre o una palabra nos resulta familiar, aunque no recordemos los detalles.",
+    "hy": "Ծանոթ է թվում",
+    "hyExplanation": "Խոսակցական արտահայտություն՝ ցույց տալու, որ երգը, անունը կամ բառը ծանոթ է, բայց ամբողջությամբ չես հիշում։",
+    "examples": [
+      { "es": "Me suena, pero no me sale el título.", "hy": "Ծանոթ է թվում, բայց վերնագիրը չեմ հիշում։" },
+      { "es": "Ese actor me suena de una película muy famosa.", "hy": "Այդ դերասանն ինձ ծանոթ է մի շատ հայտնի ֆիլմից։" }
+    ],
+    "exercise": {
+      "id": "exp-q-05",
+      "prompt": "Si dices «Esa palabra me suena», ¿qué quieres expresar?",
+      "hyPrompt": "Եթե ասում ես «Esa palabra me suena», ի՞նչ ես ուզում արտահայտել։",
+      "options": [
+        { "id": "exp-05-a", "text": "Que te resulta familiar, la has oído antes", "hy": "Որ այն քեզ ծանոթ է թվում, նախկինում լսել ես", "isCorrect": true },
+        { "id": "exp-05-b", "text": "Que hace demasiado ruido en la sala", "hy": "Որ դահլիճում չափազանց աղմուկ է", "isCorrect": false, "wrongReason": "Aquí «sonar» tiene sentido figurado de familiaridad.", "hyWrongReason": "Այստեղ «sonar»-ը փոխաբերական իմաստով ծանոթ թվալն է։" },
+        { "id": "exp-05-c", "text": "Que nunca la has escuchado en tu vida", "hy": "Որ երբեք չես լսել այն", "isCorrect": false, "wrongReason": "Para eso diríamos «no me suena de nada».", "hyWrongReason": "Դրա համար կասեինք «no me suena de nada»։" },
+        { "id": "exp-05-d", "text": "Que sabes escribirla sin ningún error", "hy": "Որ գիտես անսխալ գրել այն", "isCorrect": false, "wrongReason": "Solo indica reconocimiento parcial o familiaridad.", "hyWrongReason": "Այն ցույց է տալիս միայն մասնակի ծանոթություն։" }
+      ],
+      "explanation": "También se usa en negativo: «No me suena de nada» (No me resulta nada familiar).",
+      "hyExplanation": "Օգտագործվում է նաև ժխտական ձևով՝ «No me suena de nada» (բոլորովին ծանոթ չէ)։",
+      "example": "Me suena muchísimo esta melodía de los años ochenta.",
+      "hyExample": "80-ականների այս մեղեդին ինձ շատ ծանոթ է թվում։"
+    }
+  },
+  {
+    "id": "exp-06",
+    "expression": "No me viene",
+    "episode": "p1",
+    "timecode": "13:49",
+    "startSec": 829,
+    "explanation": "Forma natural de decir que no logras recordar en ese instante una palabra, un título o un nombre que conoces.",
+    "hy": "Մտքիս չի գալիս",
+    "hyExplanation": "Բնական խոսակցական ձև՝ ասելու, որ այդ պահին չես կարողանում հիշել ծանոթ բառը կամ անունը։",
+    "examples": [
+      { "es": "Es que no me viene el estribillo, pero la conozco.", "hy": "Ուղղակի կրկներգը մտքիս չի գալիս, բայց գիտեմ երգը։" },
+      { "es": "Sé quién escribió el libro, pero ahora no me viene su apellido.", "hy": "Գիտեմ՝ ով է գրել գիրքը, բայց հիմա ազգանունը մտքիս չի գալիս։" }
+    ],
+    "exercise": {
+      "id": "exp-q-06",
+      "prompt": "¿Cuál es un sinónimo cercano de «No me viene» en español?",
+      "hyPrompt": "Ո՞րն է «No me viene»-ի մոտ հոմանիշը իսպաներենում։",
+      "options": [
+        { "id": "exp-06-a", "text": "No me sale / No lo recuerdo ahora", "hy": "Չեմ հիշում հենց հիմա", "isCorrect": true },
+        { "id": "exp-06-b", "text": "No quiero ir a tu casa", "hy": "Չեմ ուզում գալ քո տուն", "isCorrect": false, "wrongReason": "Se refiere a que el recuerdo no viene a la mente.", "hyWrongReason": "Խոսքը հիշողության՝ մտքին չգալու մասին է։" },
+        { "id": "exp-06-c", "text": "Me queda demasiado grande", "hy": "Ինձ վրա չափազանց մեծ է", "isCorrect": false, "wrongReason": "Eso se dice sobre la ropa, no sobre la memoria.", "hyWrongReason": "Դա ասվում է հագուստի, ոչ թե հիշողության մասին։" },
+        { "id": "exp-06-d", "text": "Llego diez minutos tarde", "hy": "Տասը րոպե ուշանում եմ", "isCorrect": false, "wrongReason": "No expresa puntualidad, sino bloqueo temporal de memoria.", "hyWrongReason": "Չի վերաբերում ուշացմանը, այլ հիշողությանը։" }
+      ],
+      "explanation": "Abreviación de «no me viene a la cabeza» o «no me viene a la memoria».",
+      "hyExplanation": "«No me viene a la cabeza» (մտքիս չի գալիս) արտահայտության կարճ ձևն է։",
+      "example": "La tengo en la punta de la lengua, pero no me viene.",
+      "hyExample": "Լեզվիս ծայրին է, բայց մտքիս չի գալիս։"
+    }
+  },
+  {
+    "id": "exp-07",
+    "expression": "Lo paso pipa",
+    "episode": "p2",
+    "timecode": "3:32",
+    "startSec": 212,
+    "explanation": "Modismo muy expresivo y coloquial en España que significa divertirse muchísimo y disfrutar de un momento estupendo.",
+    "hy": "Շատ ուրախ ժամանակ եմ անցկացնում",
+    "hyExplanation": "Իսպանիայում շատ սիրված դարձվածք՝ անչափ զվարճանալու և լավ ժամանակ անցկացնելու իմաստով։",
+    "examples": [
+      { "es": "Lo paso pipa aquí, un día en el programa es un regalo.", "hy": "Այստեղ շատ ուրախ ժամանակ եմ անցկացնում, հաղորդման ամեն օրը նվեր է։" },
+      { "es": "Los niños se lo pasaron pipa jugando a Pasapalabra.", "hy": "Երեխաները շատ զվարճացան Պասապալաբրա խաղալիս։" }
+    ],
+    "exercise": {
+      "id": "exp-q-07",
+      "prompt": "Fran dice en el Programa 2: «Lo paso pipa aquí». ¿Qué siente?",
+      "hyPrompt": "Ֆրանը 2-րդ հաղորդման մեջ ասում է՝ «Lo paso pipa aquí»։ Ի՞նչ է նա զգում։",
+      "options": [
+        { "id": "exp-07-a", "text": "Que se divierte muchísimo y disfruta", "hy": "Որ անչափ զվարճանում և վայելում է", "isCorrect": true },
+        { "id": "exp-07-b", "text": "Que está aburrido y quiere marcharse", "hy": "Որ ձանձրանում է և ուզում է գնալ", "isCorrect": false, "wrongReason": "«Pasarlo pipa» significa exactamente divertirse en grande.", "hyWrongReason": "«Pasarlo pipa» նշանակում է շատ ուրախ ժամանակ անցկացնել։" },
+        { "id": "exp-07-c", "text": "Que tiene hambre después del concurso", "hy": "Որ քաղցած է մրցույթից հետո", "isCorrect": false, "wrongReason": "Aunque «pipa» también es una semilla, aquí es una locución de alegría.", "hyWrongReason": "Այստեղ դա ուրախության դարձվածք է, ոչ թե ուտելիքի։" },
+        { "id": "exp-07-d", "text": "Que está enfadado con las preguntas", "hy": "Որ բարկացած է հարցերի վրա", "isCorrect": false, "wrongReason": "Es una expresión muy alegre y positiva.", "hyWrongReason": "Դա շատ ուրախ և դրական արտահայտություն է։" }
+      ],
+      "explanation": "También se dice «pasarlo genial» o «pasarlo en grande».",
+      "hyExplanation": "Հոմանիշներն են՝ «pasarlo genial» կամ «pasarlo en grande»։",
+      "example": "En la fiesta de cumpleaños nos lo pasamos pipa.",
+      "hyExample": "Ծննդյան տոնին մենք հիանալի ժամանակ անցկացրինք։"
+    }
+  },
+  {
+    "id": "exp-08",
+    "expression": "Por nada del mundo",
+    "episode": "p2",
+    "timecode": "7:11",
+    "startSec": 431,
+    "explanation": "Expresión enfática que indica que no cambiarías o harías algo bajo ninguna circunstancia.",
+    "hy": "Աշխարհի ոչ մի բանի դիմաց",
+    "hyExplanation": "Շեշտադրված արտահայտություն՝ ոչ մի պայմանով որևէ բան չփոխելու կամ չանելու համար։",
+    "examples": [
+      { "es": "Esto no lo cambio por nada del mundo.", "hy": "Սա աշխարհի ոչ մի բանի հետ չեմ փոխի։" },
+      { "es": "No me perdería tu concierto por nada del mundo.", "hy": "Աշխարհի ոչ մի բանի դիմաց բաց չէի թողնի քո համերգը։" }
+    ],
+    "exercise": {
+      "id": "exp-q-08",
+      "prompt": "¿Qué transmite la frase «Esto no lo cambio por nada del mundo»?",
+      "hyPrompt": "Ի՞նչ է արտահայտում «Esto no lo cambio por nada del mundo» նախադասությունը։",
+      "options": [
+        { "id": "exp-08-a", "text": "Que valoras tanto algo que jamás lo cambiarías", "hy": "Որ այնքան ես գնահատում մի բան, որ երբեք չես փոխի", "isCorrect": true },
+        { "id": "exp-08-b", "text": "Que prefieres cambiarlo hoy mismo", "hy": "Որ նախընտրում ես հենց այսօր փոխել", "isCorrect": false, "wrongReason": "Expresa rechazo rotundo a cambiarlo.", "hyWrongReason": "Արտահայտում է փոխելու կտրական մերժում։" },
+        { "id": "exp-08-c", "text": "Que no te importa demasiado", "hy": "Որ քեզ համար կարևոր չէ", "isCorrect": false, "wrongReason": "Al contrario, muestra un enorme aprecio.", "hyWrongReason": "Ընդհակառակը, ցույց է տալիս մեծ սեր և գնահատանք։" },
+        { "id": "exp-08-d", "text": "Que es gratis en todas partes", "hy": "Որ ամենուր անվճար է", "isCorrect": false, "wrongReason": "No habla del precio, sino del valor afectivo.", "hyWrongReason": "Խոսքը գնի մասին չէ, այլ զգացմունքային արժեքի։" }
+      ],
+      "explanation": "Es un recurso expresivo muy habitual para reforzar una negación.",
+      "hyExplanation": "Շատ տարածված արտահայտչամիջոց է ժխտումն ուժեղացնելու համար։",
+      "example": "No dejaría de estudiar idiomas por nada del mundo.",
+      "hyExample": "Աշխարհի ոչ մի բանի դիմաց չէի դադարի լեզուներ սովորել։"
+    }
+  },
+  {
+    "id": "exp-09",
+    "expression": "Qué ilusión",
+    "episode": "p1",
+    "timecode": "9:33",
+    "startSec": 573,
+    "explanation": "Exclamación muy española para manifestar alegría sincera, emoción y entusiasmo por una noticia o un encuentro.",
+    "hy": "Ինչպիսի՜ ոգևորություն / Ի՜նչ ուրախություն",
+    "hyExplanation": "Շատ իսպանական բացականչություն՝ անկեղծ ուրախություն և ոգևորություն արտահայտելու համար։",
+    "examples": [
+      { "es": "¡Muchas gracias, qué ilusión volver al programa!", "hy": "Շատ շնորհակալություն, ինչպիսի՜ ուրախություն կրկին հաղորդմանը վերադառնալը։" },
+      { "es": "¡Qué ilusión me hace ver a toda la familia reunida!", "hy": "Ինչքա՜ն ուրախ եմ ամբողջ ընտանիքը միասին տեսնելով։" }
+    ],
+    "exercise": {
+      "id": "exp-q-09",
+      "prompt": "¿Con qué emoción se asocia «¡Qué ilusión!»?",
+      "hyPrompt": "Ո՞ր զգացմունքի հետ է կապված «¡Qué ilusión!» արտահայտությունը։",
+      "options": [
+        { "id": "exp-09-a", "text": "Alegría y entusiasmo sincero", "hy": "Անկեղծ ուրախություն և ոգևորություն", "isCorrect": true },
+        { "id": "exp-09-b", "text": "Miedo o susto repentino", "hy": "Հանկարծակի վախ", "isCorrect": false, "wrongReason": "«Ilusión» en español suele significar esperanza alegre, no miedo.", "hyWrongReason": "Իսպաներենում «ilusión»-ը սովորաբար նշանակում է ուրախ ոգևորություն։" },
+        { "id": "exp-09-c", "text": "Cansancio extremo", "hy": "Չափազանց հոգնածություն", "isCorrect": false, "wrongReason": "Expresa energía alegre, no agotamiento.", "hyWrongReason": "Արտահայտում է ուրախ եռանդ, ոչ թե հոգնածություն։" },
+        { "id": "exp-09-d", "text": "Enojo con un amigo", "hy": "Բարկություն ընկերոջ վրա", "isCorrect": false, "wrongReason": "Se dice ante noticias muy agradables.", "hyWrongReason": "Ասվում է շատ հաճելի լուրերի ժամանակ։" }
+      ],
+      "explanation": "También se usa con el verbo hacer: «Me hace mucha ilusión».",
+      "hyExplanation": "Օգտագործվում է նաև «hacer» բայով՝ «Me hace mucha ilusión» (շատ եմ ուրախանում)։",
+      "example": "¡Qué ilusión recibir tu mensaje!",
+      "hyExample": "Ինչպիսի՜ ուրախություն քո նամակը ստանալը։"
+    }
+  },
+  {
+    "id": "exp-10",
+    "expression": "Enhorabuena",
+    "episode": "p1",
+    "timecode": "4:33",
+    "startSec": 273,
+    "explanation": "Palabra estándar y cálida para felicitar a alguien por un triunfo, un nacimiento, un trabajo nuevo o un acierto.",
+    "hy": "Շնորհավորանքներ",
+    "hyExplanation": "Ջերմ և պաշտոնական/առօրյա շնորհավորանք՝ հաջողության կամ լավ իրադարձության առթիվ։",
+    "examples": [
+      { "es": "¡Enhorabuena por todo lo que lograste en el programa anterior!", "hy": "Շնորհավորանքներ նախորդ հաղորդման քո բոլոր հաջողությունների համար։" },
+      { "es": "¡Enhorabuena, has completado El Rosco!", "hy": "Շնորհավոր, դու ավարտեցիր Ռոսկոն։" }
+    ],
+    "exercise": {
+      "id": "exp-q-10",
+      "prompt": "¿En qué situación dirías «¡Enhorabuena!»?",
+      "hyPrompt": "Ո՞ր իրավիճակում կասեիր «¡Enhorabuena!»։",
+      "options": [
+        { "id": "exp-10-a", "text": "Cuando tu amigo aprueba un examen importante", "hy": "Երբ ընկերդ հանձնում է կարևոր քննություն", "isCorrect": true },
+        { "id": "exp-10-b", "text": "Cuando pides la cuenta en un café", "hy": "Երբ սրճարանում հաշիվն ես ուզում", "isCorrect": false, "wrongReason": "Es una fórmula de felicitación, no de petición.", "hyWrongReason": "Դա շնորհավորանքի բառ է, ոչ թե խնդրանքի։" },
+        { "id": "exp-10-c", "text": "Cuando preguntas la hora en la calle", "hy": "Երբ փողոցում ժամն ես հարցնում", "isCorrect": false, "wrongReason": "No tiene relación con la hora del reloj.", "hyWrongReason": "Կապ չունի ժամացույցի հետ։" },
+        { "id": "exp-10-d", "text": "Cuando alguien pierde las llaves", "hy": "Երբ ինչ-որ մեկը կորցնում է բանալիները", "isCorrect": false, "wrongReason": "Solo felicitamos ante logros o buenas noticias.", "hyWrongReason": "Շնորհավորում ենք միայն հաջողությունների առթիվ։" }
+      ],
+      "explanation": "Literalmente viene de «en hora buena», es decir, en un momento feliz y afortunado.",
+      "hyExplanation": "Բառացի նշանակում է «բարի ժամին»՝ երջանիկ և հաջող պահի առթիվ։",
+      "example": "¡Enhorabuena a todo el equipo por el trabajo!",
+      "hyExample": "Շնորհավորանքներ ամբողջ թիմին աշխատանքի համար։"
+    }
+  },
+  {
+    "id": "exp-11",
+    "expression": "Aprovechar al máximo",
+    "episode": "p1",
+    "timecode": "10:29",
+    "startSec": 629,
+    "explanation": "Sacar todo el beneficio, aprendizaje o disfrute posible de una experiencia, un tiempo o una oportunidad.",
+    "hy": "Առավելագույնս օգտվել",
+    "hyExplanation": "Որևէ հնարավորությունից, ժամանակից կամ փորձից առավելագույն օգուտ ու հաճույք ստանալ։",
+    "examples": [
+      { "es": "Estoy disfrutando y aprovechando al máximo esta experiencia.", "hy": "Վայելում և առավելագույնս օգտվում եմ այս փորձառությունից։" },
+      { "es": "Vamos a aprovechar al máximo el fin de semana soleado.", "hy": "Առավելագույնս օգտվենք արևոտ հանգստյան օրերից։" }
+    ],
+    "exercise": {
+      "id": "exp-q-11",
+      "prompt": "¿Qué significa «aprovechar al máximo las clases»?",
+      "hyPrompt": "Ի՞նչ է նշանակում «aprovechar al máximo las clases»։",
+      "options": [
+        { "id": "exp-11-a", "text": "Aprender y practicar todo lo posible en cada clase", "hy": "Ամեն դասին հնարավորինս շատ սովորել և պարապել", "isCorrect": true },
+        { "id": "exp-11-b", "text": "Faltar a la mitad del curso", "hy": "Բացակայել դասընթացի կեսից", "isCorrect": false, "wrongReason": "Eso sería desaprovechar, justo lo opuesto.", "hyWrongReason": "Դա հակառակն է՝ բաց թողնելը։" },
+        { "id": "exp-11-c", "text": "Llegar siempre al final", "hy": "Միշտ վերջում գալ", "isCorrect": false, "wrongReason": "Aprovechar al máximo implica implicación completa.", "hyWrongReason": "Առավելագույնս օգտվելը նշանակում է լիարժեք մասնակցություն։" },
+        { "id": "exp-11-d", "text": "No tomar ningún apunte", "hy": "Ոչ մի գրառում չանել", "isCorrect": false, "wrongReason": "Implica sacar el mayor provecho posible.", "hyWrongReason": "Նշանակում է ստանալ ամենամեծ օգուտը։" }
+      ],
+      "explanation": "La locución adverbial «al máximo» significa en el grado más alto posible.",
+      "hyExplanation": "«Al máximo» արտահայտությունը նշանակում է հնարավոր ամենաբարձր չափով։",
+      "example": "Aprovecha al máximo cada minuto del viaje.",
+      "hyExample": "Առավելագույնս օգտվիր ճանապարհորդության ամեն րոպեից։"
+    }
+  },
+  {
+    "id": "exp-12",
+    "expression": "No descarto ninguna oportunidad",
+    "episode": "p1",
+    "timecode": "10:39",
+    "startSec": 639,
+    "explanation": "Indica actitud abierta y flexible hacia el futuro: no cerrar ninguna puerta a nuevos proyectos o caminos.",
+    "hy": "Ոչ մի հնարավորություն չեմ բացառում",
+    "hyExplanation": "Ցույց է տալիս բաց և ճկուն վերաբերմունք ապագայի նոր ծրագրերի հանդեպ։",
+    "examples": [
+      { "es": "Ahora estoy centrada en la moda, pero no descarto ninguna otra oportunidad.", "hy": "Հիմա կենտրոնացած եմ նորաձևության վրա, բայց ոչ մի այլ հնարավորություն չեմ բացառում։" },
+      { "es": "No descarto ninguna oportunidad de estudiar en España.", "hy": "Իսպանիայում սովորելու ոչ մի հնարավորություն չեմ բացառում։" }
+    ],
+    "exercise": {
+      "id": "exp-q-12",
+      "prompt": "Si alguien dice «No descarto ninguna oportunidad», esa persona...",
+      "hyPrompt": "Եթե մեկն ասում է «No descarto ninguna oportunidad», ապա նա...",
+      "options": [
+        { "id": "exp-12-a", "text": "Está abierta a nuevos proyectos y opciones", "hy": "Բաց է նոր նախագծերի և տարբերակների համար", "isCorrect": true },
+        { "id": "exp-12-b", "text": "Rechaza todas las propuestas", "hy": "Մերժում է բոլոր առաջարկները", "isCorrect": false, "wrongReason": "«No descartar» es una doble negación positiva: mantener abiertas las opciones.", "hyWrongReason": "«No descartar» նշանակում է չմերժել, այլ բաց պահել տարբերակները։" },
+        { "id": "exp-12-c", "text": "Ya ha dejado de trabajar", "hy": "Արդեն դադարել է աշխատել", "isCorrect": false, "wrongReason": "Al contrario, busca crecer profesionalmente.", "hyWrongReason": "Ընդհակառակը, ձգտում է զարգանալ։" },
+        { "id": "exp-12-d", "text": "Solo acepta una única tarea", "hy": "Ընդունում է միայն մեկ գործ", "isCorrect": false, "wrongReason": "Dice explícitamente que no cierra ninguna puerta.", "hyWrongReason": "Հստակ ասում է, որ ոչ մի դուռ չի փակում։" }
+      ],
+      "explanation": "El verbo «descartar» significa excluir; en forma negativa («no descarto») significa considerar posible.",
+      "hyExplanation": "«Descartar» նշանակում է բացառել, իսկ «no descarto»՝ հնարավոր համարել։",
+      "example": "No descarto aprender un tercer idioma el año que viene.",
+      "hyExample": "Չեմ բացառում հաջորդ տարի երրորդ լեզու սովորելը։"
+    }
+  },
+  {
+    "id": "exp-13",
+    "expression": "Estar a gusto",
+    "episode": "p1",
+    "timecode": "4:14",
+    "startSec": 254,
+    "explanation": "Sentirse cómodo, tranquilo y contento en un lugar o en compañía de alguien. En tono cariñoso se dice también «estar a gustito».",
+    "hy": "Հարմարավետ և հանգիստ զգալ",
+    "hyExplanation": "Իրեն հարմարավետ, հանգիստ և գոհ զգալ մի տեղում կամ մարդկանց շրջապատում։",
+    "examples": [
+      { "es": "Te veo tranquilo, te veo a gustito en el plató, ¿no?", "hy": "Տեսնում եմ՝ հանգիստ ես, շատ հարմարավետ ես զգում ստուդիայում, չէ՞։" },
+      { "es": "Estoy muy a gusto aprendiendo español con vosotros.", "hy": "Շատ հաճելի և հարմարավետ եմ զգում ձեզ հետ իսպաներեն սովորելիս։" }
+    ],
+    "exercise": {
+      "id": "exp-q-13",
+      "prompt": "¿Cómo se siente una persona que está «a gusto»?",
+      "hyPrompt": "Ինչպե՞ս է իրեն զգում «a gusto» գտնվող մարդը։",
+      "options": [
+        { "id": "exp-13-a", "text": "Cómoda, relajada y feliz", "hy": "Հարմարավետ, հանգիստ և գոհ", "isCorrect": true },
+        { "id": "exp-13-b", "text": "Muy nerviosa e inquieta", "hy": "Շատ հուզված և անհանգիստ", "isCorrect": false, "wrongReason": "Estar a gusto es justo lo contrario a estar incómodo o tenso.", "hyWrongReason": "«Estar a gusto»-ն լարվածության հակառակ վիճակն է։" },
+        { "id": "exp-13-c", "text": "Con mucho frío", "hy": "Շատ մրսած", "isCorrect": false, "wrongReason": "Indica bienestar general y comodidad.", "hyWrongReason": "Ցույց է տալիս հարմարավետություն և բարեկեցություն։" },
+        { "id": "exp-13-d", "text": "Con prisa por salir", "hy": "Շտապելով դուրս գալ", "isCorrect": false, "wrongReason": "Quien está a gusto desea quedarse más tiempo.", "hyWrongReason": "Ով իրեն լավ է զգում, ուզում է մնալ։" }
+      ],
+      "explanation": "El diminutivo «a gustito» añade un matiz afectuoso y cercano muy común en España.",
+      "hyExplanation": "«A gustito» փաղաքշական ձևը հաղորդում է ջերմ և մտերմիկ երանգ։",
+      "example": "En esta cafetería se está muy a gusto leyendo.",
+      "hyExample": "Այս սրճարանում կարդալիս շատ հարմարավետ է։"
+    }
+  },
+  {
+    "id": "exp-14",
+    "expression": "Tenerlo en la punta de la lengua",
+    "episode": "p2",
+    "timecode": "16:49",
+    "startSec": 1009,
+    "explanation": "Estar a punto de recordar una palabra o un nombre sin lograr pronunciarlo todavía.",
+    "hy": "Լեզվի ծայրին լինել",
+    "hyExplanation": "Բառը կամ անունը հիշելու շեմին լինել, բայց դեռ չկարողանալ արտասանել։",
+    "examples": [
+      { "es": "¡La tengo en la punta de la lengua!", "hy": "Լեզվիս ծայրին է՛։" },
+      { "es": "Tenía el título de la canción en la punta de la lengua.", "hy": "Երգի վերնագիրը լեզվիս ծայրին էր։" }
+    ],
+    "exercise": {
+      "id": "exp-q-14",
+      "prompt": "¿Cuándo decimos «La tengo en la punta de la lengua»?",
+      "hyPrompt": "Ե՞րբ ենք ասում «La tengo en la punta de la lengua»։",
+      "options": [
+        { "id": "exp-14-a", "text": "Cuando casi recordamos una palabra pero no nos sale", "hy": "Երբ գրեթե հիշում ենք բառը, բայց չի ստացվում ասել", "isCorrect": true },
+        { "id": "exp-14-b", "text": "Cuando probamos una comida picante", "hy": "Երբ կծու ուտելիք ենք փորձում", "isCorrect": false, "wrongReason": "Es una metáfora sobre la memoria, no sobre el gusto.", "hyWrongReason": "Դա փոխաբերություն է հիշողության մասին, ոչ թե համի։" },
+        { "id": "exp-14-c", "text": "Cuando hablamos dos idiomas a la vez", "hy": "Երբ միաժամանակ երկու լեզու ենք խոսում", "isCorrect": false, "wrongReason": "Se refiere únicamente a estar a punto de recordar algo.", "hyWrongReason": "Վերաբերում է միայն ինչ-որ բան հիշելուն։" },
+        { "id": "exp-14-d", "text": "Cuando no queremos decir un secreto", "hy": "Երբ չենք ուզում գաղտնիք ասել", "isCorrect": false, "wrongReason": "Al contrario, queremos decirla pero no la recordamos aún.", "hyWrongReason": "Ընդհակառակը, ուզում ենք ասել, բայց դեռ չենք հիշում։" }
+      ],
+      "explanation": "Expresión universal que en armenio tiene exactamente la misma metáfora («լեզվիս ծայրին է»).",
+      "hyExplanation": "Այս արտահայտությունը հայերենում ունի ճիշտ նույն պատկերավոր ձևը՝ «լեզվիս ծայրին է»։",
+      "example": "Espera un segundo, la tengo en la punta de la lengua.",
+      "hyExample": "Սպասիր մի վայրկյան, լեզվիս ծայրին է։"
+    }
+  },
+  {
+    "id": "exp-15",
+    "expression": "Pegar al palo",
+    "episode": "p2",
+    "timecode": "44:42",
+    "startSec": 2682,
+    "explanation": "Expresión tomada del fútbol que significa quedarse muy cerca de acertar una respuesta.",
+    "hy": "Շատ մոտ լինել (դարպասաձողին կպչել)",
+    "hyExplanation": "Ֆուտբոլից եկած արտահայտություն՝ ճիշտ պատասխանին շատ մոտ լինելու իմաստով։",
+    "examples": [
+      { "es": "Dijiste ocote en lugar de olote: como se suele decir, pegando al palo.", "hy": "«Olote»-ի փոխարեն «ocote» ասացիր՝ ինչպես ասում են, շատ մոտ էր։" },
+      { "es": "Tu respuesta pegó al palo, solo te faltó una letra.", "hy": "Քո պատասխանը շատ մոտ էր, ընդամենը մեկ տառ պակասեց։" }
+    ],
+    "exercise": {
+      "id": "exp-q-15",
+      "prompt": "En el Programa 2, ¿por qué dice el presentador «pegando al palo»?",
+      "hyPrompt": "2-րդ հաղորդման մեջ ինչո՞ւ է հաղորդավարն ասում «pegando al palo»։",
+      "options": [
+        { "id": "exp-15-a", "text": "Porque Javier estuvo muy cerca de acertar la palabra", "hy": "Որովհետև Խավիերը շատ մոտ էր բառը գուշակելուն", "isCorrect": true },
+        { "id": "exp-15-b", "text": "Porque el micrófono golpeó la mesa", "hy": "Որովհետև բարձրախոսը հարվածեց սեղանին", "isCorrect": false, "wrongReason": "Es una metáfora deportiva que significa casi acertar.", "hyWrongReason": "Դա մարզական փոխաբերություն է՝ գրեթե գուշակելու իմաստով։" },
+        { "id": "exp-15-c", "text": "Porque la respuesta no tenía ninguna relación", "hy": "Որովհետև պատասխանը կապ չուներ", "isCorrect": false, "wrongReason": "Al contrario, solo se equivocó en una consonante.", "hyWrongReason": "Ընդհակառակը, նա սխալվեց ընդամենը մեկ բաղաձայնում։" },
+        { "id": "exp-15-d", "text": "Porque terminó el tiempo del programa", "hy": "Որովհետև հաղորդման ժամանակը վերջացավ", "isCorrect": false, "wrongReason": "Se refiere a la cercanía entre «ocote» y «olote».", "hyWrongReason": "Վերաբերում է «ocote» և «olote» բառերի նմանությանը։" }
+      ],
+      "explanation": "En fútbol, un balón que pega al palo estuvo a centímetros de ser gol.",
+      "hyExplanation": "Ֆուտբոլում դարպասաձողին կպած գնդակը մի քանի սանտիմետրով է վրիպում գոլից։",
+      "example": "¡Qué lástima, esa respuesta dio en el palo!",
+      "hyExample": "Ի՜նչ ափսոս, այդ պատասխանը շատ մոտ էր։"
+    }
+  },
+  {
+    "id": "exp-16",
+    "expression": "De un tirón",
+    "episode": "p2",
+    "timecode": "35:05",
+    "startSec": 2105,
+    "explanation": "Hacer varias cosas seguidas sin pausa ni interrupción, especialmente acertar muchas letras seguidas en El Rosco.",
+    "hy": "Մի շնչով / անընդմեջ",
+    "hyExplanation": "Մի քանի գործողություն կամ ճիշտ պատասխան անընդմեջ, առանց դադարի կատարել։",
+    "examples": [
+      { "es": "¡Siete aciertos de un tirón para Fran!", "hy": "Յոթ ճիշտ պատասխան մի շնչով Ֆրանի համար։" },
+      { "es": "Leí todo el capítulo de un tirón porque era apasionante.", "hy": "Ամբողջ գլուխը մի շնչով կարդացի, որովհետև շատ հետաքրքիր էր։" }
+    ],
+    "exercise": {
+      "id": "exp-q-16",
+      "prompt": "¿Qué significa acertar siete letras «de un tirón»?",
+      "hyPrompt": "Ի՞նչ է նշանակում յոթ տառ գուշակել «de un tirón»։",
+      "options": [
+        { "id": "exp-16-a", "text": "Acertar las siete seguidas sin detenerse ni pasar palabra", "hy": "Յոթն էլ անընդմեջ գուշակել՝ առանց կանգ առնելու", "isCorrect": true },
+        { "id": "exp-16-b", "text": "Acertar solo una letra por minuto", "hy": "Րոպեում միայն մեկ տառ գուշակել", "isCorrect": false, "wrongReason": "«De un tirón» significa de forma continua y seguida.", "hyWrongReason": "«De un tirón» նշանակում է անընդմեջ և մի շնչով։" },
+        { "id": "exp-16-c", "text": "Pedir ayuda al público", "hy": "Հանդիսատեսից օգնություն խնդրել", "isCorrect": false, "wrongReason": "Indica continuidad sin pausas.", "hyWrongReason": "Ցույց է տալիս անդադար հաջորդականություն։" },
+        { "id": "exp-16-d", "text": "Cometer un fallo al empezar", "hy": "Սկզբում սխալ անել", "isCorrect": false, "wrongReason": "Describe una racha seguida de éxitos.", "hyWrongReason": "Նկարագրում է հաջողությունների անընդմեջ շարք։" }
+      ],
+      "explanation": "Un sinónimo muy usado en el Programa 1 es «de una tirada».",
+      "hyExplanation": "1-ին հաղորդման մեջ օգտագործված հոմանիշն է՝ «de una tirada»։",
+      "example": "Completó diez preguntas de un tirón.",
+      "hyExample": "Նա մի շնչով պատասխանեց տասը հարցի։"
+    }
+  }
+]
